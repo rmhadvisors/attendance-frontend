@@ -1,9 +1,12 @@
 {
-  "redirects": [
+  "rewrites": [
     {
-      "source": "/((?!service-worker.js).*)",
-      "destination": "http://13.126.101.247:8000/$1",
-      "permanent": false
+      "source": "/api/(.*)",
+      "destination": "http://13.126.101.247:8000/$1"
+    },
+    {
+      "source": "/((?!assets|icons|favicon.svg|icons.svg|manifest.webmanifest|service-worker.js|api/).*)",
+      "destination": "/index.html"
     }
   ]
 }
